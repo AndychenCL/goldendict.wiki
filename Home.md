@@ -23,7 +23,7 @@ General questions should be asked on the official GoldenDict forum.
 1.5.0-RC2-209-gfe9312e
 Date: 10 December 2017
 
-Download 64-bit Intel version (Qt 5.6.3, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)
+
 
 Download 64-bit Intel version (Qt 5.8.0, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)
 
